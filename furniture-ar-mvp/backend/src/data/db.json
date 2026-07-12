@@ -1,0 +1,35 @@
+{
+  "furnitureItems": [
+    {
+      "id": "f-1",
+      "name": "Nordic Chair",
+      "category": "chair",
+      "imageUrl": "https://images.unsplash.com/photo-1598300053650-a5c8f2f7f8f6?auto=format&fit=crop&w=600&q=80",
+      "widthCm": 62,
+      "heightCm": 82,
+      "depthCm": 58,
+      "color": "beige",
+      "price": 149,
+      "createdAt": "2026-01-01T10:00:00.000Z",
+      "updatedAt": "2026-01-01T10:00:00.000Z"
+    }
+  ],
+  "roomScenes": [
+    {
+      "id": "r-1",
+      "name": "Living room concept",
+      "backgroundImageUrl": "",
+      "furniturePlacements": [
+        {
+          "furnitureItemId": "f-1",
+          "x": 45,
+          "y": 56,
+          "scale": 1,
+          "rotation": 0
+        }
+      ],
+      "createdAt": "2026-01-01T10:00:00.000Z",
+      "updatedAt": "2026-01-01T10:00:00.000Z"
+    }
+  ]
+}
